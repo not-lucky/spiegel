@@ -1,0 +1,43 @@
+# Build output (Makefile: build -> bin/spiegel)
+/bin/
+
+# Nix build results
+/result
+/result-*
+
+# Go test and coverage artifacts
+*.test
+coverage.out
+coverage.txt
+
+# Local spiegel state and scaffolded per-project config
+/.spiegel/
+/.spiegel-tmp/
+/.spiegel-trash/
+/.spiegel.toml
+/.spiegelignore
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Python client artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Logs and temporary files
+*.log
+tmp/
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.swp
+.DS_Store
